@@ -54,8 +54,6 @@ class OnboardingFragment : Fragment() {
         binding.bntNextPageOnboarding.setOnClickListener {
             findNavController().navigate(R.id.action_onboardingFragment_to_loginFragment)
         }
-        binding.btnSkipOnboarding.setOnClickListener {
-            findNavController().navigate(R.id.action_onboardingFragment_to_loginFragment)
-        }
+        binding.btnSkipOnboarding.setOnClickListener { findNavController().navigate(R.id.action_onboardingFragment_to_loginFragment) }
     }
 }
